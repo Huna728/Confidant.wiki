@@ -1,167 +1,167 @@
-欢迎使用《Photography Club》App!
+Welcome to the 《Photography Club》 app!
 
-请您本产品之前，请务必仔细阅读并理解《用户许可使用协议》（以下简称“本协议”）中规定的多有权利和限制。
+Please read and understand the multiple rights and restrictions specified in the user license agreement (hereinafter referred to as "this Agreement") before you can use this product.
 
-我们一向尊重并会严格保护用户在使用本产品时的合法权益（包括用户隐私、用户数据等）不受到任何侵犯。
+We always respect and strictly protect the legitimate rights and interests of users when using the product (including user privacy, user data, etc.) from any infringement.
 
-本协议（包括本文最后部分的隐私政策）是用户（包括通过各种合法途径获取到本产品的自然人、法人或其他组织机构，以下简称“用户”或“您”）与我们之间针对本产品相关事项最终的、完整的且排他的协议，并取代、合并之前的当事人之间关于上述事项的讨论和协议。
+This Agreement (including the privacy policy in the last part of this article) is the final, complete and exclusive agreement between the user (including the natural person, legal person or other organization that obtains the product through various legal means, hereinafter referred to as "user" or "you") and us, and replaces and merges the above-mentioned matters between the parties before the merger On and agreement.
 
-本协议将对用户使用本产品的行为产生法律约束力，您已承诺和保证有权利和能力订立本协议。用户开始使用本产品将视为已经接受本协议，请认真阅读并理解本协议中各种条款，包括免除和限制我们的免责条款和对用户的权利限制（未成年人审阅时应由法定监护人陪同），如果您不能接受本协议中的全部条款，请勿开始使用本产品。
+This agreement will be binding on the user's use of the product, and you have committed and guaranteed the right and ability to enter into this agreement. Users will be deemed to have accepted this agreement when they start using this product. Please carefully read and understand the terms of this agreement, including the exemption and restriction of our disclaimer and the limitation of users' rights (the minors shall be accompanied by legal guardian when reviewing). If you cannot accept all the terms of this agreement, please do not start using the product.
 
-使用账户
+Use account
 
-您必须承诺和保证：
+You must promise and guarantee that:
 
-1. 您使用本产品的行为必须合法
+1. your use of this product must be legal
 
-本产品将会依据本协议“修改和终止”的规定保留或终止您的账户。您必须承诺对您的登录信息保密、不被其他人获取与使用，并且对您在本账户下的所有行为负责。您必须将任何有可能触犯法律的、未授权使用或怀疑为未授权使用的行为在第一时间通知本产品。本产品不对您因未能遵守上述要求而造成的损失承担法律责任。
+This product will retain or terminate your account in accordance with the provisions of this Agreement "modification and termination". You must promise to keep your login information confidential, not to be obtained and used by others, and to be responsible for all your actions under this account. You must inform the product at the first time of any unauthorized use or suspected use that may violate the law. This product shall not be liable for any loss caused by your failure to comply with the above requirements.
 
-终端用户协议许可
+End user agreement license
 
-依据本协议规定，本产品将授予您以下不可转让的、非排他的许可：
+Under this agreement, the product will grant you the following non transferable and non exclusive license:
 
-1.使用本产品的权利；
+1. the right to use the product;
 
-2.在您所有的网络通信设备、计算机设备和移动通信设备上下载、安装、使用本产品的权利。
+2. the right to download, install and use this product on all your network communication equipment, computer equipment and mobile communication equipment.
 
-限制性条款
+Restrictive clause
 
-本协议对您的授权将受到以下限制：
+Your authorization under this agreement will be subject to the following restrictions:
 
-1. 您不得对本产品进行任何形式的许可、出售、租赁、转让、发行或其他商业用途；
+1. you may not license, sell, lease, transfer, issue or other commercial purposes of the product in any form;
 
-2. 除非法律禁止此类限制，否则您不得对本产品的任何部分或衍生产品进行修改、翻译、改编、合并、利用、分解、改造或反向编译、反向工程等；
+2. unless such restrictions are prohibited by law, you may not modify, translate, adapt, merge, utilize, decompose, transform or reverse compile, reverse engineer, etc. any part of the product or derivative products;
 
-3. 您不得以创建相同或竞争服务为目的使用本产品；
+3. you are not allowed to use the product for the purpose of creating the same or competitive service;
 
-4. 除非法律明文规定，否则您不得对本产品的任何部分以任何形式或方法进行生产、复制、发行、出售、下载或显示等；
+4. unless expressly provided by law, you may not produce, copy, issue, sell, download or display any part of the product in any form or method;
 
-5. 您不得删除或破坏包含在本产品中的任何版权声明或其他所有权标记。
+5. you must not delete or destroy any copyright or other ownership mark contained in this product.
 
-费用
+cost
 
-您必须自行负担购买本产品的费用，个人上网或第三方（包括但不限于电信或移动通讯提供商）收取的通讯费、信息费等相关费用。如涉及电信增值服务，我们建议您与增值服务提供商确认相关费用问题。
+You must bear the cost of purchasing this product, the communication fee, information fee and other related fees charged by the personal Internet or third party (including but not limited to the telecommunication or mobile communication provider). If it involves value-added services, we suggest that you confirm the relevant cost issues with the value-added service provider.
 
-版本
+edition
 
-任何本产品的更新版本或未来版本、更新或者其他变更将受到本协议约束。
+Any updated or future version, update or other change of this product will be subject to this agreement.
 
-遵守法律
+Compliance with the law
 
-您同意遵守《中华人民共和国合同法》、《中华人民共和国著作权法》及其实施条例、《全国人民代表大会常务委员会关于维护互联网安全的决定》（“人大安全决定”）、《中华人民共和国保守国家秘密法》、《中华人民共和国电信条例》（“电信条例“）、《中华人民共和国计算机信息系统安全保护条例》、《中华人民共和国计算机信息网络国际联网管理暂行规定》及其实施办法、《计算机信息系统国际联网保密管理规定》、《互联网信息服务管理办法》、《计算机信息网络国际联网安全保护管理办法》、《互联网电子公告服务管理规定》（“电子公告规定”）等相关中国法律法规的任何及所有的规定，并对以任何方式使用您的密码和您的账号使用本服务的任何行为及其结果承担全部责任。如违反《人大安全决定》有可能构成犯罪，被追究刑事责任。《电子公告规定》则有明文规定，上网用户使用电子公告服务系统对所发布的信息负责。《电信条例》也强调，使用电信网络传输信息的内容及其后果由电信用户负责。在任何情况下，如果本网站有理由认为您的任何行为，包括但不限于您的任何言论和其它行为违反或可能违反上述法律和法规的任何规定，本网站可在任何时候不经任何事先通知终止向您提供服务。
+You agree to abide by the contract law of the people's Republic of China, the copyright law of the people's Republic of China and its implementation regulations, the decision of the Standing Committee of the National People's Congress on the maintenance of Internet Security ("the people's Congress security decision"), the law of the people's Republic of China on safeguarding state secrets, the Telecommunications Regulations of the people's Republic of China ("telecommunication regulations")《 Regulations of the people's Republic of China on the security protection of computer information systems, interim provisions of the people's Republic of China on the administration of international network of computer information networks and their implementation measures, regulations on the administration of confidentiality of the international network of computer information systems, measures for the administration of Internet information services, measures for the administration of security protection of the international network of computer information networks, and Internet power Any and all provisions of relevant Chinese laws and regulations such as the regulations on the administration of sub announcement services ("electronic announcement provisions") and shall be fully responsible for any use of your password and any behavior and results of your account using the service in any way. If the violation of the "people's Congress security decision" may constitute a crime, he shall be investigated for criminal responsibility. The electronic announcement regulations have clear provisions, and users on the Internet are responsible for the information released by using the electronic announcement service system. The telecommunication regulations also emphasize that the content and consequences of the transmission of information using telecommunication networks are the responsibility of telecommunication users. In any case, if the website has reason to believe that any of your actions, including but not limited to any of your comments and other acts, violate or may violate any of the above laws and regulations, the website may terminate the services to you without any prior notice at any time.
 
-用户内容
+User content
 
-1.用户内容是指该用户下载、发布或以其他方式使用本产品时产生的所有内容（例如：您的信息、图片、音乐或其他内容）。
+1. user content refers to all content generated by the user when downloading, publishing or using the product in other ways (for example, your information, pictures, music or other content).
 
-2.您是您的用户内容唯一的责任人，您将承担因您的用户内容披露而导致的您或任何第三方被识别的风险。
+2. you are the only person responsible for your user content, and you will bear the risk that you or any third party are identified due to your disclosure of user content.
 
-3.您已同意您的用户内容受到权利限制（详见“权利限制”）
+3. you have agreed that your user content is subject to rights restriction (see "rights limitation" for details)
 
-权利限制
+Limitation of rights
 
-您已同意通过分享或其他方式使用本产品中的相关服务，在使用过程中，您将承担因下述行为所造成的风险而产生的全部法律责任：
+You have agreed to use the services in this product by sharing or otherwise, and you will bear all legal liabilities arising from the risks caused by the following behaviors during the use:
 
-1.破坏宪法所确定的基本原则的；
+1. destroying the basic principles established by the constitution;
 
-2.危害国家安全、泄露国家秘密、颠覆国家政权、破坏国家统一的；
+2. endangering national security, disclosing state secrets, subverting state power and destroying national unity;
 
-3.损害国家荣誉和利益的；
+3. damaging the honor and interests of the state;
 
-4.煽动民族仇恨、民族歧视，破坏民族团结的；
+4. incite national hatred or ethnic discrimination and undermine national unity;
 
-5.破坏国家宗教政策，宣扬邪教和封建迷信的；
+5. destroying the state religious policy and promoting cult and feudal superstition;
 
-6.散布淫秽、色情、赌博、暴力、凶杀、恐怖或者教唆犯罪的；
+6. spreading obscene, pornography, gambling, violence, murder, terror or abetting crime;
 
-7.侮辱或者诽谤他人，侵害他人合法权益的；
+7. insulting or slandering others and infringing on the legitimate rights and interests of others;
 
-8.含有法律、行政法规禁止的其他内容的。
+8. containing other contents prohibited by laws and administrative regulations.
 
-您已经同意不在本产品从事下列行为：
+You have agreed not to engage in the following behaviors in this product:
 
-1.发布或分享电脑病毒、蠕虫、恶意代码、故意破坏或改变计算机系统或数据的软件；
+1. software that publishes or shares computer viruses, worms, malicious codes, intentionally destroys or changes computer systems or data;
 
-2.未授权的情况下，收集其他用户的信息或数据，例如电子邮箱地址等；
+2. collect information or data of other users, such as email address, etc. without authorization;
 
-3.用自动化的方式恶意使用本产品，给服务器造成过度的负担或以其他方式干扰或损害网站服务器和网络链接；
+3. use this product maliciously in an automated way, causing excessive burden on the server or interfering or damaging the website server and network links in other ways;
 
-4.在未授权的情况下，尝试访问本产品的服务器数据或通信数据；
+4. try to access server data or communication data of the product without authorization;
 
-5.干扰、破坏本产品其他用户的使用。
+5. interfere with and destroy the use of other users of the product.
 
-修改和终止
+Modification and termination
 
-修改
+modify
 
-本协议容许变更。如果本协议有任何实质性变更，我们将通过电子邮件来通知您。变更通知之后，继续使用本产品则为您已知晓此类变更并同意条款约束；
+This agreement allows for changes. If there is any material change to this agreement, we will inform you by email. After the change notice, you will know the change and agree to the terms and regulations for continuing to use the product;
 
-我们保留在任何时候无需通知而修改、保留或关闭本产品任何服务之权利；
+We reserve the right to modify, reserve or close any service of the product without notice at any time;
 
-您已同意我们无需因修改、保留或关闭本产品任何服务之权利；
+You have agreed that we do not need to modify, retain or close any service rights of the product;
 
-您已同意我们无需因修改、保留或关闭本产品任何服务的行为对您或第三方承担责任。
+You have agreed that we do not have to be responsible to you or a third party for modifying, retaining or closing any services of this product.
 
-终止
+termination
 
-本协议自您接受之日起生效，在您使用本产品的过程中持续有效，直至依据本协议终止；
+This Agreement shall come into force from the date of acceptance and shall remain valid in the process of your use of the product until terminated in accordance with this Agreement;
 
-尽管有上述规定，如果您使用本产品的时间早于您接受本协议的时间，您在此知晓并同意本协议于您接受本协议的时间，您在此知晓并同意本协议于您第一次使用本产品时生效，除非依据本协议提前终止；
+Notwithstanding the above, if you use this product earlier than the time you accept this agreement, you hereby know and agree that this agreement will take effect on your first use of the product unless terminated in advance in accordance with this Agreement;
 
-我们可能会依据法律的规定，保留您使用本产品或者本账户的权利；无论是否通知，我们将在任何时间以任何原因终止本协议，包括出于善意的相信您违反了我们可接受使用政策或本协议的其他规定；
+We may reserve your right to use the product or this account in accordance with the provisions of law; we will terminate this agreement at any time, whether or not notified, for any reason, including breach of our acceptable use policy or other provisions of this agreement in good faith;
 
-不受前款规定所限，如果用户侵犯第三人的版权且我们接到版权所有人或版权所有人的合法代理人的通知后，我们保留终止本协议的权利；
+Without the limitation of the preceding paragraph, we reserve the right to terminate this agreement if the user infringes the copyright of a third party and we receive the notice from the copyright owner or the legal agent of the copyright owner;
 
-一旦本协议终止，您使用本产品的权利即告终止。您应当知晓您的产品终止意味着您的用户内容将从我们的活动数据库中删除。我们不因终止本协议对您承担任何责任，包括终止您的用户账户和删除您的用户内容。
+Once this agreement is terminated, your right to use this product will be terminated. You should be aware that your product termination means that your user content will be removed from our active database. We shall not be liable to you for termination of this agreement, including termination of your user account and deletion of your user content.
 
-第三方
+Third party
 
-您已知晓或同意我们的部分服务时基于第三方的技术支持获得；
+You know or agree to obtain some of our services based on the technical support of third parties;
 
-您已知晓本协议是您在与我们之前签订，而非您与上述第三方之间签订。我们是基于本产品所产生的内容、维护、支持服务、保证和由此产生的诉讼等事项的唯一责任人。您已同意遵守且授权给本产品限制您有条件地使用本产品的服务。
+You know that this agreement is entered into before you and not between you and the third party. We are the only person responsible for the content, maintenance, support services, guarantees and litigation arising from this product. You have agreed to comply with and authorize to restrict your conditional use of the services of this product.
 
-第三方信息和服务
+Third party information and services
 
-1.本产品包含了第三方的部分信息和服务。我们不控制且不对第三方的信息和服务负责；
+1. this product contains some information and services of the third party. We do not control and are not responsible for the information and services of third parties;
 
-2.我们仅为您使用方便的目的或为承诺和保证第三方的需要而提供此类信息和服务；
+2. we provide such information and services for your convenience only or for the purpose of undertaking and ensuring the needs of third parties;
 
-3.用户需对使用第三方信息和服务产生的风险承担法律责任；
+3. the user shall bear legal responsibility for the risks arising from the use of third party information and services;
 
-4.当用户访问第三方信息和服务时，适用第三方的条款和政策。
+4. when users access third party information and services, the terms and policies of the third party shall apply.
 
-赔偿
+compensate for
 
-您已同意无害地使用本产品，避免因下述行为或相关行为遭受来第三方的任何投诉、诉讼、损失、损害、责任、成本和费用（包括律师费）：
+You have agreed to use the product harmless to avoid any complaints, litigation, losses, damages, liabilities, costs and expenses (including attorney's fees) of a third party arising from or in connection with:
 
-1.用户使用本产品的行为；
+1. the user's behavior of using the product;
 
-2.用户的用户内容；
+2. user content;
 
-3.用户违反本协议的行为。
+3. the user's violation of this agreement.
 
-我们保留专属抗辩权和请求赔偿的权利
+We reserve the exclusive right of defense and the right to claim compensation
 
-您已同意，除非获得我们书面同意，您不得在您与我们共同对第三方提起的诉讼中单方和解。
+You have agreed that you may not settle unilaterally in a lawsuit brought by you with us against a third party unless we have written consent.
 
-我们将尽合理努力将此类诉讼、诉讼行为或进程通知您。
+We will use reasonable efforts to inform you of such proceedings, actions or processes.
 
-在任何情况下，本产品都不对您或任何第三方因本协议产生的任何间接性、后果性、惩罚性的、偶然的、特殊或惩罚性的损害赔偿承担责任。访问、使用本产品所产生的损坏计算机系统或移动通讯设备数据的风险将由您个人承担。
+In no event shall this product be liable to you or any third party for any indirect, consequential, punitive, incidental, special or punitive damages arising out of this agreement. The risk of accessing and using this product to damage the data of computer system or mobile communication equipment will be borne by you personally.
 
-适用法律
+Applicable law
 
-本协议适用中华人民共和国法律；
+This Agreement shall be governed by the laws of the people's Republic of China;
 
-如果双方发生纠纷，应本着友好的圆柱协商解决；如协商不成，应向所在地的法院提起诉讼。
+If there is any dispute between the two parties, it shall be settled through friendly column negotiation; if the negotiation fails, the lawsuit shall be brought to the court in the place where the dispute is located.
 
-独立性
+Independence
 
-本协议中的某些条款因故无法适用，则本协议的其他条款继续适用且无法适用的条款将会被修改，以便其能够依法适用。
+If some of the provisions of this agreement cannot be applied for any reason, the other provisions of this agreement will continue to apply and cannot be applied will be amended so that they can be applied according to law.
 
-完整性
+Integrity
 
-本协议（包括隐私政策）是您和本产品之间关于本产品相关事项的最终的、完整的、排他的协议，且取代和合并之前当事人关于此类事项（包括之前的最终用户许可、服务条款和隐私政策）的讨论和协议；
+This Agreement (including privacy policy) is the final, complete and exclusive agreement between you and the product on matters related to the product, and supersedes and merges the previous discussions and agreements of the parties on such matters (including previous end-user licenses, terms of service and privacy policies);
 
-每部分的题目只为阅读之便而无任何法律或合同义务；
+Each part of the title is for reading purposes only and has no legal or contractual obligations;
 
-除非我们书面同意，您不得转让本协议所规定的权利义务。任何违反上述规定企图转让的行为均无效。
+You may not assign the rights and obligations set forth in this Agreement unless we agree in writing. Any attempt to transfer in violation of the above provisions shall be void.
