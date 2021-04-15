@@ -165,3 +165,4 @@ This Agreement (including privacy policy) is the final, complete and exclusive a
 Each part of the title is for reading purposes only and has no legal or contractual obligations;
 
 You may not assign the rights and obligations set forth in this Agreement unless we agree in writing. Any attempt to transfer in violation of the above provisions shall be void.
+If you encounter any problems in use, please timely feedback and contact us email :y3g186k@icloud.com
