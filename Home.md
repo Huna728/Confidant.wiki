@@ -1,4 +1,4 @@
-Welcome to the 《Photography Club》 app!
+Welcome to the 《Small circle official》 app!
 
 Please read and understand the multiple rights and restrictions specified in the user license agreement (hereinafter referred to as "this Agreement") before you can use this product.
 
@@ -165,4 +165,4 @@ This Agreement (including privacy policy) is the final, complete and exclusive a
 Each part of the title is for reading purposes only and has no legal or contractual obligations;
 
 You may not assign the rights and obligations set forth in this Agreement unless we agree in writing. Any attempt to transfer in violation of the above provisions shall be void.
-If you encounter any problems in use, please timely feedback and contact us email :y3g186k@icloud.com
+If you encounter any problems in use, please timely feedback and contact us email :kflspdwgjdhfqvgnwmv@hotmail.com
